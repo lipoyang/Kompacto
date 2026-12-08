@@ -35,4 +35,4 @@
 - [データはこちら](mech/)
 
 ## 詳しい解説
-[大正こンパクと (コンパクトな新しい電子大正琴) by lipoyang | elchika](https://elchika.com/article/6b575aa8-6e87-465e-a23a-7378933b20f7/)
+[大正こンパクと (コンパクトな新しい電子大正琴) | ProtoPedia](https://protopedia.net/prototype/6743)
